@@ -10,7 +10,7 @@ function App() {
   return (
     <div>
       <h2>Sign Up</h2>
-
+<h1>Hello World</h1>
       <form>
         <label>Email:</label>
         <br />
